@@ -185,7 +185,6 @@ body {
 .card {
   display: grid;
   grid-template-rows: auto 1fr auto;
-  gap: 12px;
   padding: 12px;
   border: 2px dashed var(--accent-color);
   border-radius: 8px;
@@ -194,6 +193,7 @@ body {
 }
 
 .card-img {
+  margin-bottom: 12px;
   height: 92px;
   display: flex;
   align-items: center;
